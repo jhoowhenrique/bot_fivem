@@ -1,0 +1,64 @@
+========================================================================
+             TUTORIAL DE INSTALAÇÃO - BOT DISCORD & FIVEM
+========================================================================
+
+Este tutorial foi feito para ajudar você a configurar o bot de forma 
+rápida e simples. bjs do killua.
+
+------------------------------------------------------------------------
+1. REQUISITOS (O QUE VOCÊ PRECISA TER)
+------------------------------------------------------------------------
+- Node.js instalado no seu computador.
+- Uma base vRP (Creative, Summerz, V3, etc).
+- A pasta 'BOT_CMDS' (incluída neste pacote) dentro da pasta 
+  resources do seu servidor FiveM.
+
+------------------------------------------------------------------------
+2. CONFIGURANDO O ARQUIVO .ENV (O CORAÇÃO DO BOT)
+------------------------------------------------------------------------
+Dentro da pasta 'bot_fivem', existe um arquivo chamado '.env'. Clique com o 
+botão direito e escolha "Abrir com Bloco de Notas". Preencha assim:
+
+DISCORD_TOKEN= (O token do seu bot que você pega no site do Discord)
+GUILD_ID= (O ID do seu servidor do Discord)
+OWNER_ID= (O SEU ID de usuário do Discord para ter controle total)
+TRUSTED_USERS= (IDs de outras pessoas confiaveis separados por virgula: ID1,ID2) Somente por user_id do discord
+DB_HOST= 127.0.0.1 (Endereço do banco de dados, geralmente é esse)
+DB_USER= root (Usuário do banco de dados)
+DB_PASS= (Sua senha do banco de dados, se não tiver deixe vazio)
+DB_NAME= (O nome do banco de dados no HeidiSQL)
+BRIDGE_URL= http://127.0.0.1:30120/BOT_CMDS/command
+BRIDGE_TOKEN= killua.lua
+
+------------------------------------------------------------------------
+3. LIGANDO O BOT PELA PRIMEIRA VEZ
+------------------------------------------------------------------------
+1. Abra uma pasta de comando (CMD ou Terminal) dentro da pasta 'bot_fivem'.
+2. Digite o seguinte comando e aperte Enter:
+   npm install
+   (Isso vai baixar os arquivos que o bot precisa para funcionar)
+3. Depois, digite para ligar:
+   node index.js
+
+------------------------------------------------------------------------
+4. COMANDOS DISPONÍVEIS NO DISCORD
+------------------------------------------------------------------------
+Quando o bot estiver online, você pode usar os comandos de barra (/):
+
+/group [id] [grupo] [nível] -> Dá um cargo para alguém no jogo.
+/ban [id] [motivo]          -> Bane o jogador do servidor definitivamente.
+/kick [id] [motivo]         -> Expulsa um jogador que está online agora.
+/god [id]                   -> Recupera vida, colete, fome e sede instantaneamente.
+/addcar [id] [veiculo]      -> Adiciona um carro na garagem (Sincronizado na hora).
+/remcar [id] [veiculo]      -> Remove um carro da garagem (Sincronizado na hora).
+/wl [id]                    -> Adiciona o ID à WhiteList do servidor.
+/unwl [id]                  -> Remove o ID da WhiteList do servidor.
+/anuncio [mensagem]         -> Envia um aviso global para todos no servidor.
+/item [id] [item] [qtd]     -> Dá um item para o jogador por ID.
+
+------------------------------------------------------------------------
+DICA IMPORTANTE:
+Sempre que ligar o servidor FiveM, verifique se a pasta 'BOT_CMDS' ligou
+corretamente no console. Se ela não estiver ligada (ensure BOT_CMDS), 
+o Bot não vai conseguir enviar comandos para dentro do jogo!
+========================================================================
